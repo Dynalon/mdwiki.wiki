@@ -1,4 +1,5 @@
 Welcome to the mdwiki wiki!
+
 The documentation for the project can be found here: 
 
 * [Quick Start](https://dynalon.github.io/mdwiki/#!quickstart.md)
